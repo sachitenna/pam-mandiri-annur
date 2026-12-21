@@ -1,0 +1,456 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   PAM MANDIRI ANNUR — Design System
+   Modern Minimalist Enterprise SaaS · tema hijau-biru
+   Token lama (ink/aqua/ok/warn/bad) dipertahankan namanya agar seluruh modul
+   yang sudah ada otomatis ikut tema baru tanpa menyentuh business logic.
+   ========================================================================== */
+
+@theme {
+  /* Netral kebiruan (skala "ink") */
+  --color-ink-950: #12232e;
+  --color-ink-900: #123b50;
+  --color-ink-800: #16465e;
+  --color-ink-700: #1b5570;
+  --color-ink-600: #176b87;
+  --color-ink-500: #2c7c97;
+  --color-ink-400: #4d7282;
+  --color-ink-300: #a9c3cd;
+  --color-ink-200: #cfe0e7;
+  --color-ink-100: #e8f1f5;
+  --color-ink-50: #f5f8fa;
+
+  /* Aksen hijau-teal (skala "aqua") */
+  --color-aqua-700: #0a6a5b;
+  --color-aqua-600: #0c7d6c;
+  --color-aqua-500: #36b9ae;
+  --color-aqua-400: #5fcfc4;
+  --color-aqua-200: #b7e9e2;
+  --color-aqua-100: #ddf4f0;
+  --color-aqua-50: #eefaf7;
+
+  /* Status */
+  --color-ok-600: #0e7563;
+  --color-ok-100: #ddf4f0;
+  --color-warn-600: #95600f;
+  --color-warn-500: #e9a23b;
+  --color-warn-100: #fcefd9;
+  --color-bad-600: #b23e3e;
+  --color-bad-500: #dc5b5b;
+  --color-bad-100: #fbe3e3;
+  --color-info-600: #2a6f96;
+  --color-info-500: #358dc1;
+  --color-info-100: #e1eff8;
+
+  --color-sand-50: #f5f8fa;
+  --color-sand-100: #eef3f6;
+
+  /* Tipografi */
+  --font-sans: var(--font-app-sans), ui-sans-serif, system-ui, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+
+  /* Radius & bayangan */
+  --radius-card: 1rem;
+  --shadow-soft: 0 1px 2px rgba(18, 59, 80, 0.04), 0 4px 16px -8px rgba(18, 59, 80, 0.12);
+  --shadow-lift: 0 2px 4px rgba(18, 59, 80, 0.05), 0 12px 28px -12px rgba(18, 59, 80, 0.18);
+  --shadow-pop: 0 12px 40px -12px rgba(18, 59, 80, 0.28);
+
+  /* Animasi */
+  --animate-fade-up: fade-up 0.24s ease-out both;
+  --animate-fade-in: fade-in 0.18s ease-out both;
+  --animate-pop: pop 0.18s ease-out both;
+  --animate-slide-in: slide-in 0.22s ease-out both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: translateY(4px) scale(0.985);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes slide-in {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: none;
+    }
+  }
+}
+
+:root {
+  --bg: var(--color-sand-50);
+  --surface: #ffffff;
+  --surface-muted: var(--color-ink-50);
+  --border: #e5edf0;
+  --border-strong: #d5e2e8;
+  --text: #1b2d38;
+  --muted: #5f7382;
+  --ring: var(--color-aqua-500);
+  --ok: var(--color-ok-600);
+  --warn: var(--color-warn-500);
+  --danger: var(--color-bad-500);
+  --info: var(--color-info-500);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scrollbar-gutter: stable;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  letter-spacing: -0.006em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-ink-950);
+  font-weight: 650;
+  letter-spacing: -0.018em;
+  line-height: 1.25;
+}
+
+/* Jangan biarkan link tampil seperti HTML mentah (biru + garis bawah).
+   :where() menjaga spesifisitas 0 supaya utility warna (text-white dll.) tetap menang. */
+:where(a) {
+  color: inherit;
+  text-decoration: none;
+}
+
+:where(a):hover {
+  text-decoration: none;
+}
+
+button,
+[role="button"],
+summary {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-ink-400);
+}
+
+/* Angka finansial rata & mudah dibandingkan */
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+::selection {
+  background: var(--color-aqua-200);
+  color: var(--color-ink-950);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* Scrollbar halus */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-ink-200) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--color-ink-200);
+  border: 3px solid transparent;
+  background-clip: content-box;
+  border-radius: 999px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-300);
+  background-clip: content-box;
+}
+
+/* Skeleton loading */
+@utility skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-ink-100);
+  border-radius: 0.5rem;
+  color: transparent;
+  user-select: none;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
+    animation: shimmer 1.4s infinite;
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* ============================================================================
+   Optimasi mobile — berlaku di bawah breakpoint md (768px)
+   ========================================================================== */
+
+/* Tabel menjadi daftar kartu di layar sempit. Label diambil dari atribut
+   data-label yang diisi TableAutoCards (src/components/table-cards.tsx). */
+@media (max-width: 767px) {
+  .table-cards table {
+    display: block;
+    width: 100%;
+    min-width: 0 !important;
+  }
+  .table-cards thead {
+    display: none;
+  }
+  .table-cards tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .table-cards tbody > tr {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 0.875rem 0.95rem;
+    border: 1px solid var(--border);
+    border-radius: 0.9rem;
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+  }
+  .table-cards tbody > tr:hover {
+    background: var(--surface);
+  }
+  .table-cards td {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+    width: auto !important;
+    max-width: 100%;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+  .table-cards td::before {
+    content: attr(data-label);
+    flex: 0 0 auto;
+    max-width: 44%;
+    text-align: left;
+    font-size: 0.6875rem;
+    line-height: 1.55;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .table-cards td[data-label=""]::before {
+    display: none;
+  }
+  .table-cards td[data-label=""] {
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .table-cards td[data-label=""]:empty,
+  .table-cards td:empty {
+    display: none;
+  }
+  /* Sel dengan beberapa elemen (nama + nomor, badge + catatan) ditumpuk agar
+     tidak berdesakan dalam satu baris. Ditandai oleh TableAutoCards. */
+  .table-cards td[data-stack="1"] {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+    text-align: left;
+  }
+  .table-cards td[data-stack="1"] > * {
+    max-width: 100%;
+  }
+  .table-cards td + td {
+    padding-top: 0.4rem;
+    border-top: 1px dashed var(--border);
+  }
+  /* Baris sel aksi diberi pemisah tegas agar tidak tertukar dengan data. */
+  .table-cards td[data-label=""] + td,
+  .table-cards td[data-label=""] {
+    border-top-color: transparent;
+  }
+  /* Tautan/tombol aksi di dalam kartu mendapat area sentuh yang layak. */
+  .table-cards td a,
+  .table-cards td button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    padding-inline: 0.5rem;
+  }
+  .table-cards td a.text-xs,
+  .table-cards td button.text-xs {
+    font-size: 0.75rem;
+  }
+}
+
+/* Input pada layar sentuh: 16px mencegah zoom otomatis iOS saat fokus. */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+
+  /* Target sentuh minimum untuk kontrol yang belum punya ukuran eksplisit.
+     Hanya min-height, jadi tombol kecil di dalam baris tetap bisa dibatasi
+     sendiri lewat utility height. */
+  main button,
+  main select,
+  main input[type="submit"],
+  main a[role="button"] {
+    min-height: 2.5rem;
+  }
+
+  /* Teks panjang (nomor invoice, alamat email, URL) tidak boleh memaksa
+     halaman melebar. */
+  main h1,
+  main h2,
+  main h3,
+  main p,
+  main dd,
+  main dt,
+  main li {
+    overflow-wrap: anywhere;
+  }
+
+  /* Tautan teks yang juga berfungsi sebagai aksi tetap nyaman disentuh. */
+  main .tap {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+  }
+}
+
+/* Utilitas pendukung */
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+@utility safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@utility safe-x {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+/* Hormati preferensi reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+    color: #000;
+  }
+  /* Konten cetak memakai lebar penuh kertas, tanpa padding layar */
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  /* Hindari baris tabel & kartu terpotong di tengah halaman */
+  tr,
+  .break-inside-avoid {
+    break-inside: avoid;
+  }
+  table {
+    break-inside: auto;
+  }
+  thead {
+    display: table-header-group;
+  }
+  /* Latar berwarna tetap ikut tercetak agar badge status terbaca */
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

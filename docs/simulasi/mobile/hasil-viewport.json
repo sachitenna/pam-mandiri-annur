@@ -1,0 +1,6531 @@
+[
+  {
+    "url": "/dashboard",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 23
+  },
+  {
+    "url": "/pelanggan",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 42,
+        "cells": 42
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 5
+  },
+  {
+    "url": "/pelanggan/cmxu50xic0005xsg4qato1bdz",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      },
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      }
+    ],
+    "cards": 19
+  },
+  {
+    "url": "/pencatatan-meter",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/tagihan",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 96,
+        "cells": 96
+      },
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 30,
+        "cells": 30
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 15
+  },
+  {
+    "url": "/tagihan/cmxu50xjd000jxsg4c0bbj9u6",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 8,
+        "cells": 8
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/pembayaran",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 6
+  },
+  {
+    "url": "/pengaduan",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/pekerjaan-teknis",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/inventaris",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/pekerja",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 4
+  },
+  {
+    "url": "/kas",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 13
+  },
+  {
+    "url": "/laporan",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 12
+  },
+  {
+    "url": "/tarif",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 4,
+        "cells": 4
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/audit-log",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 170,
+        "cells": 170
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/notifikasi",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 3
+  },
+  {
+    "url": "/pengaturan",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 3,
+        "cells": 3
+      },
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 5,
+        "cells": 5
+      }
+    ],
+    "cards": 26
+  },
+  {
+    "url": "/pengaturan/whatsapp",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 14
+  },
+  {
+    "url": "/pengaturan/whatsapp/template",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/whatsapp/riwayat",
+    "w": 320,
+    "h": 640,
+    "vw": 320,
+    "sw": 320,
+    "ch": 640,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 262,
+        "stacked": true,
+        "labels": 21,
+        "cells": 21
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 7
+  },
+  {
+    "url": "/dashboard",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 23
+  },
+  {
+    "url": "/pelanggan",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 42,
+        "cells": 42
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 5
+  },
+  {
+    "url": "/pelanggan/cmxu50xic0005xsg4qato1bdz",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      },
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      }
+    ],
+    "cards": 19
+  },
+  {
+    "url": "/pencatatan-meter",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/tagihan",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 96,
+        "cells": 96
+      },
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 30,
+        "cells": 30
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 15
+  },
+  {
+    "url": "/tagihan/cmxu50xjd000jxsg4c0bbj9u6",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 8,
+        "cells": 8
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/pembayaran",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 6
+  },
+  {
+    "url": "/pengaduan",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/pekerjaan-teknis",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/inventaris",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/pekerja",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 4
+  },
+  {
+    "url": "/kas",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 13
+  },
+  {
+    "url": "/laporan",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 12
+  },
+  {
+    "url": "/tarif",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 4,
+        "cells": 4
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/audit-log",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 170,
+        "cells": 170
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/notifikasi",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 3
+  },
+  {
+    "url": "/pengaturan",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 3,
+        "cells": 3
+      },
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 5,
+        "cells": 5
+      }
+    ],
+    "cards": 26
+  },
+  {
+    "url": "/pengaturan/whatsapp",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 14
+  },
+  {
+    "url": "/pengaturan/whatsapp/template",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/whatsapp/riwayat",
+    "w": 360,
+    "h": 800,
+    "vw": 360,
+    "sw": 360,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 302,
+        "stacked": true,
+        "labels": 21,
+        "cells": 21
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 7
+  },
+  {
+    "url": "/dashboard",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 23
+  },
+  {
+    "url": "/pelanggan",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 42,
+        "cells": 42
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 5
+  },
+  {
+    "url": "/pelanggan/cmxu50xic0005xsg4qato1bdz",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      },
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      }
+    ],
+    "cards": 19
+  },
+  {
+    "url": "/pencatatan-meter",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/tagihan",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 96,
+        "cells": 96
+      },
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 30,
+        "cells": 30
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 15
+  },
+  {
+    "url": "/tagihan/cmxu50xjd000jxsg4c0bbj9u6",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 8,
+        "cells": 8
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/pembayaran",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 6
+  },
+  {
+    "url": "/pengaduan",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/pekerjaan-teknis",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/inventaris",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/pekerja",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 4
+  },
+  {
+    "url": "/kas",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 13
+  },
+  {
+    "url": "/laporan",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 12
+  },
+  {
+    "url": "/tarif",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 4,
+        "cells": 4
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/audit-log",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 170,
+        "cells": 170
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/notifikasi",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 3
+  },
+  {
+    "url": "/pengaturan",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 3,
+        "cells": 3
+      },
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 5,
+        "cells": 5
+      }
+    ],
+    "cards": 26
+  },
+  {
+    "url": "/pengaturan/whatsapp",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 14
+  },
+  {
+    "url": "/pengaturan/whatsapp/template",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/whatsapp/riwayat",
+    "w": 375,
+    "h": 812,
+    "vw": 375,
+    "sw": 375,
+    "ch": 812,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 317,
+        "stacked": true,
+        "labels": 21,
+        "cells": 21
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 7
+  },
+  {
+    "url": "/dashboard",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 23
+  },
+  {
+    "url": "/pelanggan",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 42,
+        "cells": 42
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 5
+  },
+  {
+    "url": "/pelanggan/cmxu50xic0005xsg4qato1bdz",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      },
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      }
+    ],
+    "cards": 19
+  },
+  {
+    "url": "/pencatatan-meter",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/tagihan",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 96,
+        "cells": 96
+      },
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 30,
+        "cells": 30
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 15
+  },
+  {
+    "url": "/tagihan/cmxu50xjd000jxsg4c0bbj9u6",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 8,
+        "cells": 8
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/pembayaran",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 6
+  },
+  {
+    "url": "/pengaduan",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/pekerjaan-teknis",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/inventaris",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/pekerja",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 4
+  },
+  {
+    "url": "/kas",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 13
+  },
+  {
+    "url": "/laporan",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 12
+  },
+  {
+    "url": "/tarif",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 4,
+        "cells": 4
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/audit-log",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 170,
+        "cells": 170
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/notifikasi",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 3
+  },
+  {
+    "url": "/pengaturan",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 3,
+        "cells": 3
+      },
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 5,
+        "cells": 5
+      }
+    ],
+    "cards": 26
+  },
+  {
+    "url": "/pengaturan/whatsapp",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 14
+  },
+  {
+    "url": "/pengaturan/whatsapp/template",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/whatsapp/riwayat",
+    "w": 390,
+    "h": 844,
+    "vw": 390,
+    "sw": 390,
+    "ch": 844,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 332,
+        "stacked": true,
+        "labels": 21,
+        "cells": 21
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 7
+  },
+  {
+    "url": "/dashboard",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 23
+  },
+  {
+    "url": "/pelanggan",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 42,
+        "cells": 42
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 5
+  },
+  {
+    "url": "/pelanggan/cmxu50xic0005xsg4qato1bdz",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      },
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 10,
+        "cells": 10
+      }
+    ],
+    "cards": 19
+  },
+  {
+    "url": "/pencatatan-meter",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/tagihan",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 96,
+        "cells": 96
+      },
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 30,
+        "cells": 30
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 15
+  },
+  {
+    "url": "/tagihan/cmxu50xjd000jxsg4c0bbj9u6",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 8,
+        "cells": 8
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/pembayaran",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 6
+  },
+  {
+    "url": "/pengaduan",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/pekerjaan-teknis",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/inventaris",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/pekerja",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 4
+  },
+  {
+    "url": "/kas",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 13
+  },
+  {
+    "url": "/laporan",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 12
+  },
+  {
+    "url": "/tarif",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 4,
+        "cells": 4
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/audit-log",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 170,
+        "cells": 170
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/notifikasi",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 3
+  },
+  {
+    "url": "/pengaturan",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 3,
+        "cells": 3
+      },
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 5,
+        "cells": 5
+      }
+    ],
+    "cards": 26
+  },
+  {
+    "url": "/pengaturan/whatsapp",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 14
+  },
+  {
+    "url": "/pengaturan/whatsapp/template",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/whatsapp/riwayat",
+    "w": 412,
+    "h": 915,
+    "vw": 412,
+    "sw": 412,
+    "ch": 915,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [
+      {
+        "w": 354,
+        "stacked": true,
+        "labels": 21,
+        "cells": 21
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 7
+  },
+  {
+    "url": "/dashboard",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 1,
+    "small": [
+      "Lihat semua 67x16"
+    ],
+    "tables": [],
+    "cards": 23
+  },
+  {
+    "url": "/pelanggan",
+    "w": 768,
+    "h": 1024,
+    "vw": 768,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 9,
+    "small": [
+      "+ Tambah pelanggan 167x38",
+      "INPUT 384x39",
+      "Semua statusAktifNonaktifDiputusDi 684x39",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15"
+    ],
+    "tables": [
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 42,
+        "cells": 42
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 5
+  },
+  {
+    "url": "/pelanggan/cmxu50xic0005xsg4qato1bdz",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 10,
+    "small": [
+      "← Kembali ke daftar 132x20",
+      "INPUT 336x39",
+      "INPUT 336x39",
+      "— tidak ada —Annur Utara 336x39",
+      "— tidak ada —Rumah Tangga 336x39",
+      "— tidak ada —Tes wenb 336x39",
+      "AktifNonaktifDiputus sementaraDiar 336x39",
+      "Simpan perubahan 152x36",
+      "Catat persetujuan (opt-in) 200x36",
+      "Arsipkan pelanggan 161x38"
+    ],
+    "tables": [
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 10,
+        "cells": 10
+      },
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 10,
+        "cells": 10
+      }
+    ],
+    "cards": 19
+  },
+  {
+    "url": "/pencatatan-meter",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "+ Buka periode 129x38",
+      "+ Catat meter 120x38",
+      "Tutup periode 79x16"
+    ],
+    "tables": [
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/tagihan",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 35,
+    "small": [
+      "Terbitkan tagihan 143x38",
+      "Perbarui status jatuh tempo 154x16",
+      "INPUT 384x39",
+      "Semua statusDrafMenunggu persetuju 684x39",
+      "Detail 33x15",
+      "Batalkan 49x16",
+      "Detail 33x15",
+      "Batalkan 49x16",
+      "Detail 33x15",
+      "Batalkan 49x16"
+    ],
+    "tables": [
+      {
+        "w": 871,
+        "stacked": false,
+        "labels": 96,
+        "cells": 96
+      },
+      {
+        "w": 714,
+        "stacked": false,
+        "labels": 30,
+        "cells": 30
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 15
+  },
+  {
+    "url": "/tagihan/cmxu50xjd000jxsg4c0bbj9u6",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 5,
+    "small": [
+      "Cetak 56x30",
+      "← Daftar tagihan 111x20",
+      "Beban Tumbal tes web 148x18",
+      "Catat pembayaran untuk tagihan ini 213x15",
+      "Batalkan 49x16"
+    ],
+    "tables": [
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 8,
+        "cells": 8
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/pembayaran",
+    "w": 768,
+    "h": 1024,
+    "vw": 768,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 1,
+    "small": [
+      "+ Catat pembayaran 164x38"
+    ],
+    "tables": [],
+    "cards": 6
+  },
+  {
+    "url": "/pengaduan",
+    "w": 768,
+    "h": 1024,
+    "vw": 768,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "+ Catat pengaduan 157x38",
+      "INPUT 384x39",
+      "Semua statusBaruTerverifikasiDiker 684x39"
+    ],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/pekerjaan-teknis",
+    "w": 768,
+    "h": 1024,
+    "vw": 768,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "+ Pekerjaan baru 139x38",
+      "INPUT 384x39",
+      "Semua statusDrafDitugaskanDikerjak 684x39"
+    ],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/inventaris",
+    "w": 768,
+    "h": 1024,
+    "vw": 768,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 2,
+    "small": [
+      "Catat pergerakan stok 178x38",
+      "+ Tambah barang 143x38"
+    ],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/pekerja",
+    "w": 768,
+    "h": 1024,
+    "vw": 768,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 1,
+    "small": [
+      "+ Tambah pekerja 145x38"
+    ],
+    "tables": [],
+    "cards": 4
+  },
+  {
+    "url": "/kas",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 7,
+    "small": [
+      "+ Catat pengeluaran 164x38",
+      "Bulan ini 71x30",
+      "Bulan lalu 78x30",
+      "INPUT 188x39",
+      "Tambah 80x36",
+      "INPUT 188x39",
+      "Tambah 80x36"
+    ],
+    "tables": [],
+    "cards": 13
+  },
+  {
+    "url": "/laporan",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 4,
+    "small": [
+      "Unduh CSV arus kas 111x15",
+      "CSV penerimaan 94x16",
+      "CSV tunggakan 88x16",
+      "CSV pemakaian 90x16"
+    ],
+    "tables": [
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 12
+  },
+  {
+    "url": "/tarif",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 4,
+    "small": [
+      "+ Buat paket tarif 142x38",
+      "Nonaktifkan 68x16",
+      "Hentikan 51x16",
+      "Aktifkan 46x16"
+    ],
+    "tables": [
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 4,
+        "cells": 4
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/audit-log",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 2,
+    "small": [
+      "INPUT 384x39",
+      "Semua entitasWhatsappConnection (1 684x39"
+    ],
+    "tables": [
+      {
+        "w": 1012,
+        "stacked": false,
+        "labels": 170,
+        "cells": 170
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/notifikasi",
+    "w": 768,
+    "h": 1024,
+    "vw": 768,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 3
+  },
+  {
+    "url": "/pengaturan",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 18,
+    "small": [
+      "INPUT 336x39",
+      "INPUT 336x39",
+      "INPUT 336x39",
+      "INPUT 336x39",
+      "Simpan pengaturan 158x36",
+      "INPUT 188x39",
+      "Tambah 80x36",
+      "INPUT 188x39",
+      "INPUT 188x39",
+      "Tambah 80x36"
+    ],
+    "tables": [
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 3,
+        "cells": 3
+      },
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 5,
+        "cells": 5
+      }
+    ],
+    "cards": 26
+  },
+  {
+    "url": "/pengaturan/whatsapp",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 11,
+    "small": [
+      "Tagih pelanggan → 125x20",
+      "Template pesan 105x20",
+      "Riwayat 52x20",
+      "Hubungkan WhatsApp 200x36",
+      "Mulai sesi baru 148x38",
+      "INPUT 336x39",
+      "INPUT 336x39",
+      "INPUT 336x39",
+      "INPUT 336x39",
+      "Simpan pengaturan 158x36"
+    ],
+    "tables": [],
+    "cards": 14
+  },
+  {
+    "url": "/pengaturan/whatsapp/template",
+    "w": 768,
+    "h": 1024,
+    "vw": 758,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "← Integrasi WhatsApp 147x20",
+      "Simpan template 141x36",
+      "Tampilkan pratinjau 180x38"
+    ],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/whatsapp/riwayat",
+    "w": 768,
+    "h": 1024,
+    "vw": 768,
+    "sw": 758,
+    "ch": 1024,
+    "overflow": [],
+    "smallCount": 8,
+    "small": [
+      "Integrasi WhatsApp → 147x20",
+      "INPUT 338x39",
+      "Semua statusAntreanMengirimTerkiri 338x39",
+      "Semua petugasRudi Rasyid 338x39",
+      "Dari tanggal 338x39",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15"
+    ],
+    "tables": [
+      {
+        "w": 684,
+        "stacked": false,
+        "labels": 21,
+        "cells": 21
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 7
+  },
+  {
+    "url": "/dashboard",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 1,
+    "small": [
+      "Lihat semua 67x16"
+    ],
+    "tables": [],
+    "cards": 23
+  },
+  {
+    "url": "/pelanggan",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 9,
+    "small": [
+      "+ Tambah pelanggan 167x38",
+      "INPUT 384x39",
+      "Semua statusAktifNonaktifDiputusDi 916x39",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15"
+    ],
+    "tables": [
+      {
+        "w": 916,
+        "stacked": false,
+        "labels": 42,
+        "cells": 42
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 5
+  },
+  {
+    "url": "/pelanggan/cmxu50xic0005xsg4qato1bdz",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 10,
+    "small": [
+      "← Kembali ke daftar 132x20",
+      "INPUT 290x39",
+      "INPUT 290x39",
+      "— tidak ada —Annur Utara 290x39",
+      "— tidak ada —Rumah Tangga 290x39",
+      "— tidak ada —Tes wenb 290x39",
+      "AktifNonaktifDiputus sementaraDiar 290x39",
+      "Simpan perubahan 152x36",
+      "Catat persetujuan (opt-in) 200x36",
+      "Arsipkan pelanggan 161x38"
+    ],
+    "tables": [
+      {
+        "w": 640,
+        "stacked": false,
+        "labels": 10,
+        "cells": 10
+      },
+      {
+        "w": 640,
+        "stacked": false,
+        "labels": 10,
+        "cells": 10
+      }
+    ],
+    "cards": 19
+  },
+  {
+    "url": "/pencatatan-meter",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "+ Buka periode 129x38",
+      "+ Catat meter 120x38",
+      "Tutup periode 79x16"
+    ],
+    "tables": [
+      {
+        "w": 916,
+        "stacked": false,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/tagihan",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 35,
+    "small": [
+      "Terbitkan tagihan 143x38",
+      "Perbarui status jatuh tempo 154x16",
+      "INPUT 384x39",
+      "Semua statusDrafMenunggu persetuju 916x39",
+      "Detail 33x15",
+      "Batalkan 49x16",
+      "Detail 33x15",
+      "Batalkan 49x16",
+      "Detail 33x15",
+      "Batalkan 49x16"
+    ],
+    "tables": [
+      {
+        "w": 916,
+        "stacked": false,
+        "labels": 96,
+        "cells": 96
+      },
+      {
+        "w": 916,
+        "stacked": false,
+        "labels": 30,
+        "cells": 30
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 15
+  },
+  {
+    "url": "/tagihan/cmxu50xjd000jxsg4c0bbj9u6",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 5,
+    "small": [
+      "Cetak 56x30",
+      "← Daftar tagihan 111x20",
+      "Beban Tumbal tes web 148x18",
+      "Catat pembayaran untuk tagihan ini 213x15",
+      "Batalkan 49x16"
+    ],
+    "tables": [
+      {
+        "w": 640,
+        "stacked": false,
+        "labels": 8,
+        "cells": 8
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/pembayaran",
+    "w": 1280,
+    "h": 800,
+    "vw": 1280,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 1,
+    "small": [
+      "+ Catat pembayaran 164x38"
+    ],
+    "tables": [],
+    "cards": 6
+  },
+  {
+    "url": "/pengaduan",
+    "w": 1280,
+    "h": 800,
+    "vw": 1280,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "+ Catat pengaduan 157x38",
+      "INPUT 384x39",
+      "Semua statusBaruTerverifikasiDiker 916x39"
+    ],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/pekerjaan-teknis",
+    "w": 1280,
+    "h": 800,
+    "vw": 1280,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "+ Pekerjaan baru 139x38",
+      "INPUT 384x39",
+      "Semua statusDrafDitugaskanDikerjak 916x39"
+    ],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/inventaris",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 2,
+    "small": [
+      "Catat pergerakan stok 178x38",
+      "+ Tambah barang 143x38"
+    ],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/pekerja",
+    "w": 1280,
+    "h": 800,
+    "vw": 1280,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 1,
+    "small": [
+      "+ Tambah pekerja 145x38"
+    ],
+    "tables": [],
+    "cards": 4
+  },
+  {
+    "url": "/kas",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 7,
+    "small": [
+      "+ Catat pengeluaran 164x38",
+      "Bulan ini 71x30",
+      "Bulan lalu 78x30",
+      "INPUT 188x39",
+      "Tambah 80x36",
+      "INPUT 188x39",
+      "Tambah 80x36"
+    ],
+    "tables": [],
+    "cards": 13
+  },
+  {
+    "url": "/laporan",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 4,
+    "small": [
+      "Unduh CSV arus kas 111x15",
+      "CSV penerimaan 94x16",
+      "CSV tunggakan 88x16",
+      "CSV pemakaian 90x16"
+    ],
+    "tables": [
+      {
+        "w": 640,
+        "stacked": false,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 12
+  },
+  {
+    "url": "/tarif",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 4,
+    "small": [
+      "+ Buat paket tarif 142x38",
+      "Nonaktifkan 68x16",
+      "Hentikan 51x16",
+      "Aktifkan 46x16"
+    ],
+    "tables": [
+      {
+        "w": 916,
+        "stacked": false,
+        "labels": 4,
+        "cells": 4
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/audit-log",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 2,
+    "small": [
+      "INPUT 384x39",
+      "Semua entitasWhatsappConnection (1 916x39"
+    ],
+    "tables": [
+      {
+        "w": 1012,
+        "stacked": false,
+        "labels": 170,
+        "cells": 170
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/notifikasi",
+    "w": 1280,
+    "h": 800,
+    "vw": 1280,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 3
+  },
+  {
+    "url": "/pengaturan",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 18,
+    "small": [
+      "INPUT 452x39",
+      "INPUT 452x39",
+      "INPUT 452x39",
+      "INPUT 452x39",
+      "Simpan pengaturan 158x36",
+      "INPUT 188x39",
+      "Tambah 80x36",
+      "INPUT 188x39",
+      "INPUT 188x39",
+      "Tambah 80x36"
+    ],
+    "tables": [
+      {
+        "w": 916,
+        "stacked": false,
+        "labels": 3,
+        "cells": 3
+      },
+      {
+        "w": 916,
+        "stacked": false,
+        "labels": 5,
+        "cells": 5
+      }
+    ],
+    "cards": 26
+  },
+  {
+    "url": "/pengaturan/whatsapp",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 11,
+    "small": [
+      "Tagih pelanggan → 125x20",
+      "Template pesan 105x20",
+      "Riwayat 52x20",
+      "Hubungkan WhatsApp 200x36",
+      "Mulai sesi baru 148x38",
+      "INPUT 452x39",
+      "INPUT 452x39",
+      "INPUT 452x39",
+      "INPUT 452x39",
+      "Simpan pengaturan 158x36"
+    ],
+    "tables": [],
+    "cards": 14
+  },
+  {
+    "url": "/pengaturan/whatsapp/template",
+    "w": 1280,
+    "h": 800,
+    "vw": 1270,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "← Integrasi WhatsApp 147x20",
+      "Simpan template 141x36",
+      "Tampilkan pratinjau 180x38"
+    ],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/whatsapp/riwayat",
+    "w": 1280,
+    "h": 800,
+    "vw": 1280,
+    "sw": 1270,
+    "ch": 800,
+    "overflow": [],
+    "smallCount": 4,
+    "small": [
+      "Integrasi WhatsApp → 147x20",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15"
+    ],
+    "tables": [
+      {
+        "w": 916,
+        "stacked": false,
+        "labels": 21,
+        "cells": 21
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 7
+  },
+  {
+    "url": "/dashboard",
+    "w": 1440,
+    "h": 900,
+    "vw": 1430,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 1,
+    "small": [
+      "Lihat semua 67x16"
+    ],
+    "tables": [],
+    "cards": 23
+  },
+  {
+    "url": "/pelanggan",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 9,
+    "small": [
+      "+ Tambah pelanggan 167x38",
+      "INPUT 384x39",
+      "Semua statusAktifNonaktifDiputusDi 1076x39",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15"
+    ],
+    "tables": [
+      {
+        "w": 1076,
+        "stacked": false,
+        "labels": 42,
+        "cells": 42
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 5
+  },
+  {
+    "url": "/pelanggan/cmxu50xic0005xsg4qato1bdz",
+    "w": 1440,
+    "h": 900,
+    "vw": 1430,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 10,
+    "small": [
+      "← Kembali ke daftar 132x20",
+      "INPUT 343x39",
+      "INPUT 343x39",
+      "— tidak ada —Annur Utara 343x39",
+      "— tidak ada —Rumah Tangga 343x39",
+      "— tidak ada —Tes wenb 343x39",
+      "AktifNonaktifDiputus sementaraDiar 343x39",
+      "Simpan perubahan 152x36",
+      "Catat persetujuan (opt-in) 200x36",
+      "Arsipkan pelanggan 161x38"
+    ],
+    "tables": [
+      {
+        "w": 698,
+        "stacked": false,
+        "labels": 10,
+        "cells": 10
+      },
+      {
+        "w": 698,
+        "stacked": false,
+        "labels": 10,
+        "cells": 10
+      }
+    ],
+    "cards": 19
+  },
+  {
+    "url": "/pencatatan-meter",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "+ Buka periode 129x38",
+      "+ Catat meter 120x38",
+      "Tutup periode 79x16"
+    ],
+    "tables": [
+      {
+        "w": 1076,
+        "stacked": false,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/tagihan",
+    "w": 1440,
+    "h": 900,
+    "vw": 1430,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 35,
+    "small": [
+      "Terbitkan tagihan 143x38",
+      "Perbarui status jatuh tempo 154x16",
+      "INPUT 384x39",
+      "Semua statusDrafMenunggu persetuju 1076x39",
+      "Detail 33x15",
+      "Batalkan 49x16",
+      "Detail 33x15",
+      "Batalkan 49x16",
+      "Detail 33x15",
+      "Batalkan 49x16"
+    ],
+    "tables": [
+      {
+        "w": 1076,
+        "stacked": false,
+        "labels": 96,
+        "cells": 96
+      },
+      {
+        "w": 1076,
+        "stacked": false,
+        "labels": 30,
+        "cells": 30
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 15
+  },
+  {
+    "url": "/tagihan/cmxu50xjd000jxsg4c0bbj9u6",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 5,
+    "small": [
+      "Cetak 56x30",
+      "← Daftar tagihan 111x20",
+      "Beban Tumbal tes web 148x18",
+      "Catat pembayaran untuk tagihan ini 213x15",
+      "Batalkan 49x16"
+    ],
+    "tables": [
+      {
+        "w": 698,
+        "stacked": false,
+        "labels": 8,
+        "cells": 8
+      }
+    ],
+    "cards": 6
+  },
+  {
+    "url": "/pembayaran",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 1,
+    "small": [
+      "+ Catat pembayaran 164x38"
+    ],
+    "tables": [],
+    "cards": 6
+  },
+  {
+    "url": "/pengaduan",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "+ Catat pengaduan 157x38",
+      "INPUT 384x39",
+      "Semua statusBaruTerverifikasiDiker 1076x39"
+    ],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/pekerjaan-teknis",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "+ Pekerjaan baru 139x38",
+      "INPUT 384x39",
+      "Semua statusDrafDitugaskanDikerjak 1076x39"
+    ],
+    "tables": [],
+    "cards": 7
+  },
+  {
+    "url": "/inventaris",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 2,
+    "small": [
+      "Catat pergerakan stok 178x38",
+      "+ Tambah barang 143x38"
+    ],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/pekerja",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 1,
+    "small": [
+      "+ Tambah pekerja 145x38"
+    ],
+    "tables": [],
+    "cards": 4
+  },
+  {
+    "url": "/kas",
+    "w": 1440,
+    "h": 900,
+    "vw": 1430,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 7,
+    "small": [
+      "+ Catat pengeluaran 164x38",
+      "Bulan ini 71x30",
+      "Bulan lalu 78x30",
+      "INPUT 188x39",
+      "Tambah 80x36",
+      "INPUT 188x39",
+      "Tambah 80x36"
+    ],
+    "tables": [],
+    "cards": 13
+  },
+  {
+    "url": "/laporan",
+    "w": 1440,
+    "h": 900,
+    "vw": 1430,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 4,
+    "small": [
+      "Unduh CSV arus kas 111x15",
+      "CSV penerimaan 94x16",
+      "CSV tunggakan 88x16",
+      "CSV pemakaian 90x16"
+    ],
+    "tables": [
+      {
+        "w": 640,
+        "stacked": false,
+        "labels": 48,
+        "cells": 48
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 12
+  },
+  {
+    "url": "/tarif",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 4,
+    "small": [
+      "+ Buat paket tarif 142x38",
+      "Nonaktifkan 68x16",
+      "Hentikan 51x16",
+      "Aktifkan 46x16"
+    ],
+    "tables": [
+      {
+        "w": 1076,
+        "stacked": false,
+        "labels": 4,
+        "cells": 4
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/audit-log",
+    "w": 1440,
+    "h": 900,
+    "vw": 1430,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 2,
+    "small": [
+      "INPUT 384x39",
+      "Semua entitasWhatsappConnection (1 1076x39"
+    ],
+    "tables": [
+      {
+        "w": 1076,
+        "stacked": false,
+        "labels": 170,
+        "cells": 170
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 4
+  },
+  {
+    "url": "/notifikasi",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 0,
+    "small": [],
+    "tables": [],
+    "cards": 3
+  },
+  {
+    "url": "/pengaturan",
+    "w": 1440,
+    "h": 900,
+    "vw": 1430,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 18,
+    "small": [
+      "INPUT 532x39",
+      "INPUT 532x39",
+      "INPUT 532x39",
+      "INPUT 532x39",
+      "Simpan pengaturan 158x36",
+      "INPUT 188x39",
+      "Tambah 80x36",
+      "INPUT 188x39",
+      "INPUT 188x39",
+      "Tambah 80x36"
+    ],
+    "tables": [
+      {
+        "w": 1076,
+        "stacked": false,
+        "labels": 3,
+        "cells": 3
+      },
+      {
+        "w": 1076,
+        "stacked": false,
+        "labels": 5,
+        "cells": 5
+      }
+    ],
+    "cards": 26
+  },
+  {
+    "url": "/pengaturan/whatsapp",
+    "w": 1440,
+    "h": 900,
+    "vw": 1430,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 11,
+    "small": [
+      "Tagih pelanggan → 125x20",
+      "Template pesan 105x20",
+      "Riwayat 52x20",
+      "Hubungkan WhatsApp 200x36",
+      "Mulai sesi baru 148x38",
+      "INPUT 532x39",
+      "INPUT 532x39",
+      "INPUT 532x39",
+      "INPUT 532x39",
+      "Simpan pengaturan 158x36"
+    ],
+    "tables": [],
+    "cards": 14
+  },
+  {
+    "url": "/pengaturan/whatsapp/template",
+    "w": 1440,
+    "h": 900,
+    "vw": 1430,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 3,
+    "small": [
+      "← Integrasi WhatsApp 147x20",
+      "Simpan template 141x36",
+      "Tampilkan pratinjau 180x38"
+    ],
+    "tables": [],
+    "cards": 8
+  },
+  {
+    "url": "/whatsapp/riwayat",
+    "w": 1440,
+    "h": 900,
+    "vw": 1440,
+    "sw": 1430,
+    "ch": 900,
+    "overflow": [],
+    "smallCount": 4,
+    "small": [
+      "Integrasi WhatsApp → 147x20",
+      "Detail 33x15",
+      "Detail 33x15",
+      "Detail 33x15"
+    ],
+    "tables": [
+      {
+        "w": 1076,
+        "stacked": false,
+        "labels": 21,
+        "cells": 21
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      },
+      {
+        "w": 0,
+        "stacked": false,
+        "labels": 0,
+        "cells": 0
+      }
+    ],
+    "cards": 7
+  }
+]

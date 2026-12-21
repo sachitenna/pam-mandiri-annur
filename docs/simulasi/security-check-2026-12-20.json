@@ -1,0 +1,193 @@
+{
+  "base": "http://localhost:3000",
+  "time": "2026-12-20T05:27:56.911Z",
+  "pass": 36,
+  "fail": 0,
+  "results": [
+    {
+      "name": "Header CSP ada di /login",
+      "ok": true,
+      "detail": "default-src 'self'; script-src 'self' 'nonce-MZ9tx62XgQsGD/Z…"
+    },
+    {
+      "name": "CSP punya default-src",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "CSP punya object-src 'none'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "CSP punya frame-ancestors 'none'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "script-src memakai nonce",
+      "ok": true,
+      "detail": "script-src 'self' 'nonce-MZ9tx62XgQsGD/ZodcpN3A==' 'strict-d"
+    },
+    {
+      "name": "script-src memakai 'strict-dynamic'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "script-src TANPA 'unsafe-inline'",
+      "ok": true,
+      "detail": "script-src 'self' 'nonce-MZ9tx62XgQsGD/ZodcpN3A==' 'strict-d"
+    },
+    {
+      "name": "style-src masih 'unsafe-inline' (didokumentasikan)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nonce CSP berbeda antar request",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "X-Content-Type-Options: nosniff",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "X-Frame-Options: DENY",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Referrer-Policy ketat di /login",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Permissions-Policy ada",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "X-Powered-By tidak bocor",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login Cache-Control no-store",
+      "ok": true,
+      "detail": "no-store, max-age=0"
+    },
+    {
+      "name": "/forgot-password Cache-Control no-store",
+      "ok": true,
+      "detail": "no-store, max-age=0"
+    },
+    {
+      "name": "/reset-password nonaktif: tidak ada form password baru",
+      "ok": true,
+      "detail": "HTTP 200, disabled=true, input=false"
+    },
+    {
+      "name": "/forgot-password tidak membuat form kirim token",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/setup tidak terbuka saat admin sudah ada",
+      "ok": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "/dashboard tanpa sesi ditolak",
+      "ok": true,
+      "detail": "HTTP 307 -> /login"
+    },
+    {
+      "name": "/pelanggan tanpa sesi ditolak",
+      "ok": true,
+      "detail": "HTTP 307 -> /login"
+    },
+    {
+      "name": "/tagihan tanpa sesi ditolak",
+      "ok": true,
+      "detail": "HTTP 307 -> /login"
+    },
+    {
+      "name": "/pembayaran tanpa sesi ditolak",
+      "ok": true,
+      "detail": "HTTP 307 -> /login"
+    },
+    {
+      "name": "/pengaturan tanpa sesi ditolak",
+      "ok": true,
+      "detail": "HTTP 307 -> /login"
+    },
+    {
+      "name": "/api/whatsapp/status tanpa sesi ditolak 401",
+      "ok": true,
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Respons API tanpa sesi tidak membocorkan data sesi/QR",
+      "ok": true,
+      "detail": "49 byte"
+    },
+    {
+      "name": "/laporan/export tanpa sesi ditolak",
+      "ok": true,
+      "detail": "HTTP 307 -> http://localhost:3000/login"
+    },
+    {
+      "name": "/portal sudah dihapus (404)",
+      "ok": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "/portal/tagihan sudah dihapus (404)",
+      "ok": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "/portal/pengaduan sudah dihapus (404)",
+      "ok": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "/portal/notifikasi sudah dihapus (404)",
+      "ok": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "Halaman publik tidak membocorkan DATABASE_URL/hash/secret",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Body 2MB tidak membuat server error 500",
+      "ok": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "404 tidak membocorkan stack trace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Halaman setup/404 bersih dari stack trace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rate-limit",
+      "ok": true,
+      "detail": "SKIP produksi, diuji di dev"
+    },
+    {
+      "name": "Route harness tidak ada di build produksi",
+      "ok": true,
+      "detail": "HTTP 404"
+    }
+  ]
+}

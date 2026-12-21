@@ -1,0 +1,1494 @@
+{
+  "generatedAt": "2026-12-20T05:11:42.047Z",
+  "database": "pam_mandiri_annur_sim_test",
+  "baseUrl": "http://localhost:3100",
+  "environment": {
+    "node": "v26.15.1",
+    "appUrl": "http://localhost:3000"
+  },
+  "totals": {
+    "steps": 17,
+    "pass": 16,
+    "fail": 0,
+    "blocked": 0,
+    "notTested": 1,
+    "checks": 238,
+    "checkFail": 0
+  },
+  "money": {
+    "rumus": {
+      "piutangAktif": "sum(total invoice UNPAID/PARTIAL/PAID/OVERDUE) - alokasi dari pembayaran POSTED",
+      "tidakDitagih": "CANCELLED, DRAFT, PENDING_APPROVAL tidak masuk piutang",
+      "pembayaranVoid": "tidak dihitung sebagai penerimaan; alokasinya tidak mengurangi piutang",
+      "unallocated": "pembayaran POSTED - alokasi POSTED"
+    },
+    "perStatus": {
+      "PAID": {
+        "count": 2,
+        "total": 80000
+      },
+      "OVERDUE": {
+        "count": 8,
+        "total": 314000
+      },
+      "CANCELLED": {
+        "count": 1,
+        "total": 31000
+      }
+    },
+    "totalSemuaInvoice": 425000,
+    "totalInvoiceAktif": 394000,
+    "totalCancelled": 31000,
+    "totalStatusTakDitagih": 0,
+    "totalPosted": 135000,
+    "totalVoid": 34000,
+    "alokasiPosted": 135000,
+    "alokasiVoid": 0,
+    "unallocatedPosted": 0,
+    "unallocatedPayments": [],
+    "piutangAktif": 259000,
+    "totalExpense": 50000,
+    "arusKasBersih": 85000,
+    "rekonsiliasiCocok": true,
+    "perInvoice": [
+      {
+        "invoiceNo": "INV/202611/00001",
+        "status": "PAID",
+        "total": 46000,
+        "allocatedPosted": 46000,
+        "allocatedVoid": 0,
+        "outstanding": 0,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202611/00002",
+        "status": "OVERDUE",
+        "total": 61000,
+        "allocatedPosted": 0,
+        "allocatedVoid": 0,
+        "outstanding": 61000,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202611/00003",
+        "status": "OVERDUE",
+        "total": 87500,
+        "allocatedPosted": 30000,
+        "allocatedVoid": 0,
+        "outstanding": 57500,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202611/00004",
+        "status": "OVERDUE",
+        "total": 7000,
+        "allocatedPosted": 0,
+        "allocatedVoid": 0,
+        "outstanding": 7000,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202611/00005",
+        "status": "PAID",
+        "total": 34000,
+        "allocatedPosted": 34000,
+        "allocatedVoid": 0,
+        "outstanding": 0,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202612/00001",
+        "status": "OVERDUE",
+        "total": 34000,
+        "allocatedPosted": 0,
+        "allocatedVoid": 0,
+        "outstanding": 34000,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202612/00002",
+        "status": "OVERDUE",
+        "total": 43000,
+        "allocatedPosted": 0,
+        "allocatedVoid": 0,
+        "outstanding": 43000,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202612/00003",
+        "status": "OVERDUE",
+        "total": 46500,
+        "allocatedPosted": 0,
+        "allocatedVoid": 0,
+        "outstanding": 46500,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202612/00004",
+        "status": "OVERDUE",
+        "total": 7000,
+        "allocatedPosted": 0,
+        "allocatedVoid": 0,
+        "outstanding": 7000,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202612/00005",
+        "status": "OVERDUE",
+        "total": 28000,
+        "allocatedPosted": 25000,
+        "allocatedVoid": 0,
+        "outstanding": 3000,
+        "billable": true
+      },
+      {
+        "invoiceNo": "INV/202701/00001",
+        "status": "CANCELLED",
+        "total": 31000,
+        "allocatedPosted": 0,
+        "allocatedVoid": 0,
+        "outstanding": 0,
+        "billable": false
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "T1",
+      "title": "Bootstrap akun Super Admin & pengaturan organisasi",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Login Super Admin",
+          "ok": true,
+          "detail": "redirect /dashboard"
+        },
+        {
+          "label": "Simpan pengaturan organisasi",
+          "ok": true,
+          "detail": "Pengaturan organisasi disimpan."
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Master data: wilayah, kategori, metode bayar, akun kas, kategori pengeluaran, pekerja",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Buat wilayah TST-A1",
+          "ok": true,
+          "detail": "Wilayah Wilayah Uji A ditambahkan."
+        },
+        {
+          "label": "Buat wilayah TST-B1",
+          "ok": true,
+          "detail": "Wilayah Wilayah Uji B ditambahkan."
+        },
+        {
+          "label": "Tolak kode wilayah duplikat",
+          "ok": true,
+          "detail": "Kode wilayah sudah dipakai."
+        },
+        {
+          "label": "Buat kategori TST-R1",
+          "ok": true,
+          "detail": "Kategori Rumah Tangga Uji ditambahkan."
+        },
+        {
+          "label": "Buat kategori TST-N1",
+          "ok": true,
+          "detail": "Kategori Niaga Uji ditambahkan."
+        },
+        {
+          "label": "Buat metode bayar Tunai Uji",
+          "ok": true,
+          "detail": "Metode Tunai Uji ditambahkan."
+        },
+        {
+          "label": "Buat metode bayar Transfer Uji",
+          "ok": true,
+          "detail": "Metode Transfer Uji ditambahkan."
+        },
+        {
+          "label": "Buat akun kas Kas Uji",
+          "ok": true,
+          "detail": "Akun kas ditambahkan."
+        },
+        {
+          "label": "Buat akun kas Bank Uji",
+          "ok": true,
+          "detail": "Akun kas ditambahkan."
+        },
+        {
+          "label": "Buat kategori pengeluaran",
+          "ok": true,
+          "detail": "Kategori pengeluaran ditambahkan."
+        },
+        {
+          "label": "Tambah pekerja",
+          "ok": true,
+          "detail": "Pekerja Petugas Uji Lapangan (PGW-0001) ditambahkan."
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Akun pengguna per peran & pembatasan akses",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Buat akun ADMIN",
+          "ok": true,
+          "detail": "Pengguna sim.admin@annur.test dibuat dengan peran ADMIN."
+        },
+        {
+          "label": "Buat akun SUPERVISOR",
+          "ok": true,
+          "detail": "Pengguna sim.supervisor@annur.test dibuat dengan peran SUPERVISOR."
+        },
+        {
+          "label": "Buat akun METER_READER",
+          "ok": true,
+          "detail": "Pengguna sim.reader@annur.test dibuat dengan peran METER_READER."
+        },
+        {
+          "label": "Buat akun CASHIER",
+          "ok": true,
+          "detail": "Pengguna sim.cashier@annur.test dibuat dengan peran CASHIER."
+        },
+        {
+          "label": "Buat akun TECHNICIAN",
+          "ok": true,
+          "detail": "Pengguna sim.technician@annur.test dibuat dengan peran TECHNICIAN."
+        },
+        {
+          "label": "Tolak email pengguna duplikat",
+          "ok": true,
+          "detail": "Email sudah terdaftar."
+        },
+        {
+          "label": "Tolak password lemah",
+          "ok": true,
+          "detail": "Password minimal 10 karakter."
+        },
+        {
+          "label": "Login admin",
+          "ok": true,
+          "detail": "redirect /dashboard"
+        },
+        {
+          "label": "Login supervisor",
+          "ok": true,
+          "detail": "redirect /dashboard"
+        },
+        {
+          "label": "Login reader",
+          "ok": true,
+          "detail": "redirect /dashboard"
+        },
+        {
+          "label": "Login cashier",
+          "ok": true,
+          "detail": "redirect /dashboard"
+        },
+        {
+          "label": "Login technician",
+          "ok": true,
+          "detail": "redirect /dashboard"
+        },
+        {
+          "label": "Tolak password salah",
+          "ok": true,
+          "detail": "Email atau password salah."
+        },
+        {
+          "label": "Kasir tidak boleh membuat tarif",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        },
+        {
+          "label": "Pencatat meter tidak boleh menerbitkan tagihan",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        },
+        {
+          "label": "Teknisi tidak boleh mencatat pembayaran",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        },
+        {
+          "label": "Supervisor tidak boleh mengelola pengguna",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        },
+        {
+          "label": "Admin tidak boleh mengelola pengguna (hanya Super Admin)",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        },
+        {
+          "label": "Pencatat meter tidak boleh mengubah inventaris",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        },
+        {
+          "label": "ADMIN boleh melihat Pengaturan (hanya baca)",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "ADMIN tidak melihat form khusus Super Admin",
+          "ok": true,
+          "detail": "form pengguna tersembunyi"
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Tarif flat & progresif + validasi",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Buat tarif flat",
+          "ok": true,
+          "detail": "Paket tarif \"TST Tarif Flat Rumah Tangga\" dibuat."
+        },
+        {
+          "label": "Buat tarif progresif 3 blok",
+          "ok": true,
+          "detail": "Paket tarif \"TST Tarif Progresif Niaga\" dibuat."
+        },
+        {
+          "label": "Tolak blok tarif tidak bersambung",
+          "ok": true,
+          "detail": "Blok tarif tidak bersambung pada 15 m3 (blok sebelumnya berakhir di 10)."
+        },
+        {
+          "label": "Tolak blok terbuka bukan di akhir",
+          "ok": true,
+          "detail": "Blok terbuka hanya boleh berada di urutan terakhir."
+        },
+        {
+          "label": "Tolak tarif flat harga nol",
+          "ok": true,
+          "detail": "Tarif flat memerlukan harga per m3 lebih dari nol."
+        },
+        {
+          "label": "Tolak angka di luar INT4",
+          "ok": true,
+          "detail": "Angka terlalu besar. Maksimal 2.147.483.647."
+        },
+        {
+          "label": "Tarif flat tersimpan dengan nilai benar",
+          "ok": true,
+          "detail": "{\"p\":3000,\"a\":5000}"
+        },
+        {
+          "label": "Tarif progresif punya 3 blok",
+          "ok": true,
+          "detail": "3 blok"
+        },
+        {
+          "label": "Tarif flat tanpa blok",
+          "ok": true,
+          "detail": "0 blok"
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "title": "Pendaftaran pelanggan, meter, dan validasi",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Daftar pelanggan A",
+          "ok": true,
+          "detail": "Pelanggan ANN-000001 — TST Pelanggan A Lunas berhasil ditambahkan."
+        },
+        {
+          "label": "Daftar pelanggan B",
+          "ok": true,
+          "detail": "Pelanggan ANN-000002 — TST Pelanggan B Tunggakan berhasil ditambahkan."
+        },
+        {
+          "label": "Daftar pelanggan C",
+          "ok": true,
+          "detail": "Pelanggan ANN-000003 — TST Pelanggan C Sebagian berhasil ditambahkan."
+        },
+        {
+          "label": "Daftar pelanggan D",
+          "ok": true,
+          "detail": "Pelanggan ANN-000004 — TST Pelanggan D Meter Bermasalah berhasil ditambahkan."
+        },
+        {
+          "label": "Daftar pelanggan E",
+          "ok": true,
+          "detail": "Pelanggan ANN-000005 — TST Pelanggan E Pengaduan berhasil ditambahkan."
+        },
+        {
+          "label": "Tolak pelanggan dengan data tidak valid",
+          "ok": true,
+          "detail": "Nama pelanggan minimal 2 karakter."
+        },
+        {
+          "label": "Tolak nomor meter duplikat",
+          "ok": true,
+          "detail": "Nomor meter \"TST-MTR-0001\" sudah dipakai pelanggan lain."
+        },
+        {
+          "label": "Pelanggan A punya 1 meter",
+          "ok": true,
+          "detail": "customerNo=ANN-000001"
+        },
+        {
+          "label": "Pelanggan B punya 1 meter",
+          "ok": true,
+          "detail": "customerNo=ANN-000002"
+        },
+        {
+          "label": "Pelanggan C punya 1 meter",
+          "ok": true,
+          "detail": "customerNo=ANN-000003"
+        },
+        {
+          "label": "Pelanggan D punya 1 meter",
+          "ok": true,
+          "detail": "customerNo=ANN-000004"
+        },
+        {
+          "label": "Pelanggan E punya 1 meter",
+          "ok": true,
+          "detail": "customerNo=ANN-000005"
+        },
+        {
+          "label": "Ubah data pelanggan A",
+          "ok": true,
+          "detail": "Perubahan pelanggan disimpan."
+        },
+        {
+          "label": "Perubahan pelanggan tersimpan",
+          "ok": true,
+          "detail": "0800000099"
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "title": "Periode tagihan: buat, duplikat, tutup, buka kembali",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Buat periode 2026-11",
+          "ok": true,
+          "detail": "Periode November 2026 dibuka."
+        },
+        {
+          "label": "Buat periode 2026-12",
+          "ok": true,
+          "detail": "Periode Desember 2026 dibuka."
+        },
+        {
+          "label": "Tolak periode duplikat",
+          "ok": true,
+          "detail": "Periode November 2026 sudah ada."
+        }
+      ]
+    },
+    {
+      "id": "T7",
+      "title": "Pencatatan meter: normal, meter mundur, pemakaian nol, validasi",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Catat meter A Nov 12 m3",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 12 m3."
+        },
+        {
+          "label": "Catat meter B Nov 18 m3",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 18 m3."
+        },
+        {
+          "label": "Catat meter C Nov 25 m3 (progresif)",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 25 m3."
+        },
+        {
+          "label": "Catat meter D Nov 100 m3 (tidak naik)",
+          "ok": true,
+          "detail": "Tersimpan. Pemakaian nol ditandai untuk ditinjau."
+        },
+        {
+          "label": "Catat meter E Nov 9 m3",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 9 m3."
+        },
+        {
+          "label": "Tolak angka meter mundur (100 → 95)",
+          "ok": true,
+          "detail": "Angka meter (95) lebih kecil dari pembacaan sebelumnya (100). Periksa kemungkinan meter rusak atau diganti sebelum menyimpan."
+        },
+        {
+          "label": "Catat ulang meter pelanggan sama di periode sama (koreksi)",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 13 m3."
+        },
+        {
+          "label": "Koreksi memperbarui baris yang sama (bukan duplikat)",
+          "ok": true,
+          "detail": "reading=13"
+        },
+        {
+          "label": "Catat meter A Des 22 m3",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 9 m3."
+        },
+        {
+          "label": "Catat meter B Des 30 m3",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 12 m3."
+        },
+        {
+          "label": "Catat meter C Des 40 m3",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 15 m3."
+        },
+        {
+          "label": "Catat meter D Des 100 m3 (pemakaian nol)",
+          "ok": true,
+          "detail": "Tersimpan. Pemakaian nol ditandai untuk ditinjau."
+        },
+        {
+          "label": "Catat meter E Des 16 m3",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 7 m3."
+        },
+        {
+          "label": "Pemakaian nol ditandai anomali",
+          "ok": true,
+          "detail": "anomalyFlag=ZERO_USAGE"
+        },
+        {
+          "label": "Pencatat meter tidak boleh menyetujui pembacaan",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        }
+      ]
+    },
+    {
+      "id": "T8",
+      "title": "Persetujuan pembacaan & penerbitan tagihan",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Setujui pembacaan Nov (2b1to5)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Setujui pembacaan Nov (57zlxh)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Setujui pembacaan Nov (0i4uft)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Setujui pembacaan Nov (76y0ne)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Setujui pembacaan Nov (91vlim)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Setujui pembacaan Des (2b1to5)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Setujui pembacaan Des (57zlxh)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Setujui pembacaan Des (0i4uft)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Setujui pembacaan Des (76y0ne)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Setujui pembacaan Des (91vlim)",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Tolak penolakan tanpa alasan memadai",
+          "ok": true,
+          "detail": "Alasan penolakan wajib diisi minimal 5 karakter."
+        },
+        {
+          "label": "Terbitkan tagihan Nov",
+          "ok": true,
+          "detail": "5 tagihan diterbitkan untuk periode November 2026. (created=5, skipped=0)"
+        },
+        {
+          "label": "Terbitkan tagihan Des",
+          "ok": true,
+          "detail": "5 tagihan diterbitkan untuk periode Desember 2026. (created=5, skipped=0)"
+        },
+        {
+          "label": "Tagihan Nov terbit 5",
+          "ok": true,
+          "detail": "5 tagihan"
+        },
+        {
+          "label": "Tagihan Des terbit 5",
+          "ok": true,
+          "detail": "5 tagihan"
+        },
+        {
+          "label": "Perhitungan tagihan flat A = 13×3000+7000",
+          "ok": true,
+          "detail": "total=46000, harap=46000"
+        },
+        {
+          "label": "Perhitungan tagihan progresif C",
+          "ok": true,
+          "detail": "total=87500, harap=87500"
+        },
+        {
+          "label": "Tagihan D pemakaian 0 tetap berisi biaya tetap",
+          "ok": true,
+          "detail": "usage=0, total=7000"
+        },
+        {
+          "label": "Terbitkan ulang tidak menduplikasi tagihan",
+          "ok": true,
+          "detail": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "T9",
+      "title": "Pembayaran: lunas, sebagian, lebih bayar, idempotensi, void",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Bayar lunas tagihan A Nov",
+          "ok": true,
+          "detail": "Pembayaran PAY/202612/000001 tercatat. Teralokasi ke 1 tagihan."
+        },
+        {
+          "label": "Status tagihan A menjadi PAID",
+          "ok": true,
+          "detail": "PAID"
+        },
+        {
+          "label": "Alokasi pembayaran A = total tagihan",
+          "ok": true,
+          "detail": "46000"
+        },
+        {
+          "label": "Kunci idempotensi ganda ditolak",
+          "ok": true,
+          "detail": "Pembayaran ini sudah tercatat sebagai PAY/202612/000001. Tidak dicatat dua kali."
+        },
+        {
+          "label": "Hanya satu pembayaran tercatat untuk A",
+          "ok": true,
+          "detail": "1 pembayaran"
+        },
+        {
+          "label": "Bayar sebagian tagihan C",
+          "ok": true,
+          "detail": "Pembayaran PAY/202612/000002 tercatat. Teralokasi ke 1 tagihan."
+        },
+        {
+          "label": "Status tagihan C menjadi PARTIAL",
+          "ok": true,
+          "detail": "PARTIAL"
+        },
+        {
+          "label": "Sisa tagihan C benar",
+          "ok": true,
+          "detail": "sisa=57500"
+        },
+        {
+          "label": "Terima pembayaran lebih besar dari tagihan",
+          "ok": true,
+          "detail": "Pembayaran PAY/202612/000003 tercatat. Teralokasi ke 2 tagihan."
+        },
+        {
+          "label": "Kelebihan bayar tidak dialokasikan melebihi total",
+          "ok": true,
+          "detail": "alokasi=34000, total=34000"
+        },
+        {
+          "label": "Status tagihan E menjadi PAID",
+          "ok": true,
+          "detail": "PAID"
+        },
+        {
+          "label": "Tolak pembayaran nominal nol",
+          "ok": true,
+          "detail": "Nominal pembayaran harus lebih dari nol."
+        },
+        {
+          "label": "Bayar tagihan A Des",
+          "ok": true,
+          "detail": "Pembayaran PAY/202612/000004 tercatat. Teralokasi ke 1 tagihan."
+        },
+        {
+          "label": "Kasir tidak boleh void pembayaran",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        },
+        {
+          "label": "Super Admin membatalkan pembayaran",
+          "ok": true,
+          "detail": "Pembayaran PAY/202612/000004 dibatalkan. Alokasi dilepas dan tagihan diperbarui."
+        },
+        {
+          "label": "Tagihan A Des kembali UNPAID setelah void",
+          "ok": true,
+          "detail": "UNPAID"
+        },
+        {
+          "label": "Alokasi pembayaran void dibersihkan",
+          "ok": true,
+          "detail": "0 alokasi"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "title": "Tunggakan & penandaan lewat jatuh tempo",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Jalankan penandaan jatuh tempo",
+          "ok": true,
+          "detail": "8 tagihan ditandai lewat jatuh tempo."
+        },
+        {
+          "label": "Tagihan B Nov lewat jatuh tempo ditandai",
+          "ok": true,
+          "detail": "status=OVERDUE (jatuh tempo 2026-11-14)"
+        },
+        {
+          "label": "Pelanggan B punya tunggakan 2 periode",
+          "ok": true,
+          "detail": "2 tagihan, sisa Rp104000"
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "title": "Pengaduan: buat, assign, ubah status, akun non-staf ditolak",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Buat pengaduan pelanggan E",
+          "ok": true,
+          "detail": "Pengaduan ADU-000001 dicatat."
+        },
+        {
+          "label": "Nomor tiket terbentuk",
+          "ok": true,
+          "detail": "ADU-000001"
+        },
+        {
+          "label": "Tugaskan pengaduan ke teknisi",
+          "ok": true,
+          "detail": "Pengaduan ADU-000001 ditugaskan ke Sim TECHNICIAN."
+        },
+        {
+          "label": "Kasir tidak boleh menugaskan pengaduan",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        },
+        {
+          "label": "Penugasan menaikkan status ke VERIFIED",
+          "ok": true,
+          "detail": "VERIFIED"
+        },
+        {
+          "label": "Ubah status pengaduan → kerjakan",
+          "ok": true,
+          "detail": "Status pengaduan diperbarui."
+        },
+        {
+          "label": "Ubah status pengaduan → selesai",
+          "ok": true,
+          "detail": "Status pengaduan diperbarui."
+        },
+        {
+          "label": "Status akhir pengaduan RESOLVED",
+          "ok": true,
+          "detail": "RESOLVED"
+        },
+        {
+          "label": "Riwayat perubahan status tercatat",
+          "ok": true,
+          "detail": "3 event"
+        },
+        {
+          "label": "Login akun non-staf (role CUSTOMER) ditolak",
+          "ok": true,
+          "detail": "Akun ini tidak memiliki akses ke aplikasi internal."
+        },
+        {
+          "label": "Login ditolak tidak membuat sesi",
+          "ok": true,
+          "detail": "0 cookie"
+        },
+        {
+          "label": "Tanpa sesi, dashboard dialihkan ke /login",
+          "ok": true,
+          "detail": "HTTP 307 -> /login"
+        },
+        {
+          "label": "Halaman /portal sudah tidak ada",
+          "ok": true,
+          "detail": "HTTP 404"
+        },
+        {
+          "label": "Tanpa sesi staf, aksi staf ditolak",
+          "ok": true,
+          "detail": "Sesi berakhir. Silakan masuk kembali."
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "title": "Pekerjaan teknis + pemakaian material + stok",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Buat barang inventaris",
+          "ok": true,
+          "detail": "Barang Pipa PVC 1/2 inch (TEST) (TST-BRG-001) ditambahkan dengan stok 0."
+        },
+        {
+          "label": "Stok masuk 20",
+          "ok": true,
+          "detail": "Stok Pipa PVC 1/2 inch (TEST) kini 20 meter."
+        },
+        {
+          "label": "Stok jadi 20",
+          "ok": true,
+          "detail": "stok=20"
+        },
+        {
+          "label": "Tolak pengeluaran melebihi stok",
+          "ok": true,
+          "detail": "Stok Pipa PVC 1/2 inch (TEST) hanya 20 meter."
+        },
+        {
+          "label": "Buat pekerjaan teknis",
+          "ok": true,
+          "detail": "Pekerjaan WO-000001 dibuat."
+        },
+        {
+          "label": "Nomor pekerjaan terbentuk",
+          "ok": true,
+          "detail": "WO-000001"
+        },
+        {
+          "label": "Teknisi memakai material 3 meter",
+          "ok": true,
+          "detail": "Material dicatat dan stok diperbarui."
+        },
+        {
+          "label": "Stok berkurang 3 menjadi 17",
+          "ok": true,
+          "detail": "stok=17"
+        },
+        {
+          "label": "Pekerjaan dimulai",
+          "ok": true,
+          "detail": "Pekerjaan WO-000001 diperbarui."
+        },
+        {
+          "label": "Pekerjaan selesai",
+          "ok": true,
+          "detail": "Pekerjaan WO-000001 diperbarui."
+        },
+        {
+          "label": "Status pekerjaan COMPLETED",
+          "ok": true,
+          "detail": "COMPLETED"
+        },
+        {
+          "label": "Material tercatat di pekerjaan",
+          "ok": true,
+          "detail": "1 material"
+        },
+        {
+          "label": "Penyesuaian stok (opname)",
+          "ok": true,
+          "detail": "Stok Pipa PVC 1/2 inch (TEST) kini 17 meter."
+        },
+        {
+          "label": "Stok setelah opname = 17",
+          "ok": true,
+          "detail": "stok=17"
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "title": "Kas & pengeluaran",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Catat pengeluaran kas",
+          "ok": true,
+          "detail": "Pengeluaran tercatat."
+        },
+        {
+          "label": "Pengeluaran tersimpan Rp50.000",
+          "ok": true,
+          "detail": "Rp50000"
+        },
+        {
+          "label": "Tolak pengeluaran nominal negatif",
+          "ok": true,
+          "detail": "Nominal harus lebih dari nol."
+        },
+        {
+          "label": "Teknisi tidak boleh mencatat pengeluaran",
+          "ok": true,
+          "detail": "Anda tidak berhak melakukan tindakan ini."
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "title": "Laporan, ekspor CSV, audit log, dan integrasi WhatsApp",
+      "status": "PASS",
+      "notes": [
+        "Notifikasi internal terbentuk: 17.",
+        "Status WhatsApp: DISCONNECTED (tanpa sesi)."
+      ],
+      "checks": [
+        {
+          "label": "Halaman dashboard",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman daftar pelanggan",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman daftar pekerja",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman pencatatan meter",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman tarif",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman tagihan",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman pembayaran",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman kas",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman pengaduan",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman pekerjaan teknis",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman inventaris",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman laporan",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman notifikasi",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman pengaturan",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman pengaturan WhatsApp",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman riwayat WhatsApp",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Halaman audit log",
+          "ok": true,
+          "detail": "HTTP 200"
+        },
+        {
+          "label": "Ekspor CSV pendapatan",
+          "ok": true,
+          "detail": "HTTP 200, 4 baris"
+        },
+        {
+          "label": "Ekspor CSV tunggakan",
+          "ok": true,
+          "detail": "HTTP 200, 9 baris"
+        },
+        {
+          "label": "Ekspor CSV pemakaian",
+          "ok": true,
+          "detail": "HTTP 200, 11 baris"
+        },
+        {
+          "label": "Ekspor CSV kas",
+          "ok": true,
+          "detail": "HTTP 200, 13 baris"
+        },
+        {
+          "label": "Tolak jenis ekspor tidak dikenal",
+          "ok": true,
+          "detail": "HTTP 400"
+        },
+        {
+          "label": "Teknisi tidak boleh ekspor laporan",
+          "ok": true,
+          "detail": "HTTP 403"
+        },
+        {
+          "label": "Audit mencatat customer.create",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat customer.update",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat reading.record",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat reading.update",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat reading.approve",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat invoice.generate",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat invoice.mark_overdue",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat payment.create",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat payment.void",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat complaint.create",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat complaint.status",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat complaint.assign",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat workorder.create",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat workorder.status",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat workorder.material",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat inventory_item.create",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat inventory.in",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat inventory.adjust",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat expense.create",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat settings.update",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat user.create",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Audit mencatat tariff.create",
+          "ok": true,
+          "detail": "ada"
+        },
+        {
+          "label": "Kasir melihat status WhatsApp tanpa QR",
+          "ok": true,
+          "detail": "qr=null"
+        }
+      ]
+    },
+    {
+      "id": "T14-WA",
+      "title": "Kirim pesan WhatsApp nyata",
+      "status": "NOT TESTED",
+      "notes": [
+        "Sesi WhatsApp sengaja di-logout pemilik; sesuai instruksi, pengiriman nyata di-skip dan akan diuji sendiri oleh pemilik."
+      ],
+      "checks": []
+    },
+    {
+      "id": "T16",
+      "title": "Kontrol: tolak pembacaan, tutup/buka periode, batalkan tagihan, nonaktifkan akun, rute portal dihapus",
+      "status": "PASS",
+      "notes": [],
+      "checks": [
+        {
+          "label": "Buat periode 2027-01",
+          "ok": true,
+          "detail": "Periode Januari 2027 dibuka."
+        },
+        {
+          "label": "Catat meter A Jan 2027 (30 m3)",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 8 m3."
+        },
+        {
+          "label": "Pemakaian Jan dihitung dari pembacaan Des (30−22=8)",
+          "ok": true,
+          "detail": "usage=8"
+        },
+        {
+          "label": "Tolak penolakan dengan alasan terlalu pendek",
+          "ok": true,
+          "detail": "Alasan penolakan wajib diisi minimal 5 karakter."
+        },
+        {
+          "label": "Supervisor menolak pembacaan",
+          "ok": true,
+          "detail": "Pencatatan ditolak dan dikembalikan."
+        },
+        {
+          "label": "Status pembacaan menjadi REJECTED",
+          "ok": true,
+          "detail": "REJECTED"
+        },
+        {
+          "label": "Pencatatan ulang setelah ditolak diterima",
+          "ok": true,
+          "detail": "Pencatatan tersimpan. Pemakaian 8 m3."
+        },
+        {
+          "label": "Setujui pembacaan ulang",
+          "ok": true,
+          "detail": "Pencatatan disetujui."
+        },
+        {
+          "label": "Tutup periode 2027-01",
+          "ok": true,
+          "detail": "Periode Januari 2027 ditutup."
+        },
+        {
+          "label": "Status periode menjadi CLOSED",
+          "ok": true,
+          "detail": "CLOSED"
+        },
+        {
+          "label": "Pencatatan pada periode tertutup ditolak",
+          "ok": true,
+          "detail": "Periode Januari 2027 sudah ditutup."
+        },
+        {
+          "label": "Buka kembali periode 2027-01 (belum ada tagihan)",
+          "ok": true,
+          "detail": "Periode Januari 2027 dibuka kembali."
+        },
+        {
+          "label": "Status periode kembali OPEN",
+          "ok": true,
+          "detail": "OPEN"
+        },
+        {
+          "label": "Terbitkan tagihan Jan 2027",
+          "ok": true,
+          "detail": "1 tagihan diterbitkan untuk periode Januari 2027. (created=1)"
+        },
+        {
+          "label": "Tagihan Jan A = 8×3000+7000",
+          "ok": true,
+          "detail": "total=31000"
+        },
+        {
+          "label": "Penerbitan tagihan pada periode tertutup ditolak",
+          "ok": true,
+          "detail": "Periode Januari 2027 sudah ditutup."
+        },
+        {
+          "label": "Buka ulang ditolak bila sudah ada tagihan terbit (aturan bisnis)",
+          "ok": true,
+          "detail": "Periode tidak dapat dibuka ulang: sudah ada 1 tagihan terbit."
+        },
+        {
+          "label": "Tolak pembatalan tagihan tanpa alasan memadai",
+          "ok": true,
+          "detail": "Alasan pembatalan wajib diisi minimal 5 karakter."
+        },
+        {
+          "label": "Batalkan tagihan Jan A",
+          "ok": true,
+          "detail": "Tagihan INV/202701/00001 dibatalkan."
+        },
+        {
+          "label": "Status tagihan menjadi CANCELLED",
+          "ok": true,
+          "detail": "CANCELLED"
+        },
+        {
+          "label": "Tolak pembatalan tagihan yang sudah dibayar",
+          "ok": true,
+          "detail": "Tagihan sudah memiliki pembayaran. Batalkan pembayarannya terlebih dahulu, jangan hapus tagihan."
+        },
+        {
+          "label": "Tandai jatuh tempo ulang tidak mengubah tagihan CANCELLED",
+          "ok": true,
+          "detail": "0 tagihan ditandai lewat jatuh tempo."
+        },
+        {
+          "label": "Buat akun sementara untuk uji nonaktif",
+          "ok": true,
+          "detail": "Pengguna sim.nonaktif@annur.test dibuat dengan peran CASHIER."
+        },
+        {
+          "label": "Nonaktifkan akun",
+          "ok": true,
+          "detail": "sim.nonaktif@annur.test kini INACTIVE."
+        },
+        {
+          "label": "Akun nonaktif tidak bisa masuk",
+          "ok": true,
+          "detail": "Akun ini tidak aktif. Hubungi administrator."
+        },
+        {
+          "label": "Aktifkan kembali akun",
+          "ok": true,
+          "detail": "sim.nonaktif@annur.test kini ACTIVE."
+        },
+        {
+          "label": "Nonaktifkan pekerja",
+          "ok": true,
+          "detail": "Petugas Uji Lapangan ditandai nonaktif."
+        },
+        {
+          "label": "Rute /portal tidak tersedia",
+          "ok": true,
+          "detail": "HTTP 404"
+        },
+        {
+          "label": "Rute /portal/tagihan tidak tersedia",
+          "ok": true,
+          "detail": "HTTP 404"
+        },
+        {
+          "label": "Rute /portal/pembayaran tidak tersedia",
+          "ok": true,
+          "detail": "HTTP 404"
+        },
+        {
+          "label": "Rute /portal/pengaduan tidak tersedia",
+          "ok": true,
+          "detail": "HTTP 404"
+        },
+        {
+          "label": "Rute /portal/notifikasi tidak tersedia",
+          "ok": true,
+          "detail": "HTTP 404"
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "title": "Rekonsiliasi piutang per invoice (status dipisah)",
+      "status": "PASS",
+      "notes": [
+        "Status PAID: 2 invoice, Rp80000",
+        "Status OVERDUE: 8 invoice, Rp314000",
+        "Status CANCELLED: 1 invoice, Rp31000",
+        "Piutang aktif per invoice: INV/202611/00002=Rp61000, INV/202611/00003=Rp57500, INV/202611/00004=Rp7000, INV/202612/00001=Rp34000, INV/202612/00002=Rp43000, INV/202612/00003=Rp46500, INV/202612/00004=Rp7000, INV/202612/00005=Rp3000",
+        "Penerimaan per akun kas: {\"cmxve1ojp000mxsh8k8l77t67\":105000,\"cmxve1oky000pxsh8sdyzwpx2\":30000}",
+        "Total pengeluaran Rp50000; arus kas bersih Rp85000."
+      ],
+      "checks": [
+        {
+          "label": "Tidak ada invoice CANCELLED yang masuk piutang aktif",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "Tidak ada alokasi POSTED ke invoice CANCELLED",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "Tidak ada invoice aktif dengan saldo negatif",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "Invoice PAID bersisa nol",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "Invoice UNPAID masih bersisa penuh",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "Invoice PARTIAL bersisa di antara 0 dan total",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "Alokasi VOID tidak mengurangi piutang aktif",
+          "ok": true,
+          "detail": "postedOnly=259000, ledger=259000"
+        },
+        {
+          "label": "Piutang agregat = total invoice - cancelled - alokasi POSTED",
+          "ok": true,
+          "detail": "independen=259000, perInvoice=259000"
+        },
+        {
+          "label": "Total pembayaran POSTED = alokasi POSTED + belum teralokasi",
+          "ok": true,
+          "detail": "posted=135000, alokasi=135000, unallocated=0"
+        },
+        {
+          "label": "Pembayaran VOID tidak menyisakan alokasi aktif",
+          "ok": true,
+          "detail": "alokasiVoid=0"
+        },
+        {
+          "label": "Tidak ada pembayaran yang alokasinya melebihi nominal",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "label": "Total penerimaan kas = total pembayaran POSTED",
+          "ok": true,
+          "detail": "kas=135000, posted=135000"
+        },
+        {
+          "label": "Stok akhir = IN 20 - material 3 (ADJUST ke 17)",
+          "ok": true,
+          "detail": "stok=17, IN=20"
+        },
+        {
+          "label": "Invoice CANCELLED Rp31.000 ada dan tidak masuk piutang",
+          "ok": true,
+          "detail": "1 invoice CANCELLED Rp31.000"
+        }
+      ]
+    }
+  ]
+}

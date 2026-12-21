@@ -1,0 +1,851 @@
+// PAM Mandiri Annur — skema database
+// Uang disimpan sebagai integer Rupiah (bukan float). Volume air: integer m3.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------------------------------------------------------------------------
+// ENUM
+// ---------------------------------------------------------------------------
+
+enum Role {
+  SUPER_ADMIN
+  ADMIN
+  METER_READER
+  CASHIER
+  TECHNICIAN
+  SUPERVISOR
+  CUSTOMER
+}
+
+enum UserStatus {
+  ACTIVE
+  INACTIVE
+}
+
+enum CustomerStatus {
+  ACTIVE
+  INACTIVE
+  SUSPENDED // diputus sementara
+  ARCHIVED
+}
+
+enum MeterStatus {
+  ACTIVE
+  REPLACED
+  BROKEN
+  REMOVED
+}
+
+enum PeriodStatus {
+  OPEN
+  CLOSED
+}
+
+enum ReadingStatus {
+  PENDING // belum dicatat
+  RECORDED // sudah dicatat
+  NEEDS_REVIEW // menunggu verifikasi
+  APPROVED // disetujui
+  REJECTED // ditolak / perlu perbaikan
+}
+
+enum AssignmentStatus {
+  ASSIGNED
+  COMPLETED
+}
+
+enum TariffType {
+  FLAT
+  PROGRESSIVE
+}
+
+enum MinimumPolicy {
+  NONE
+  VOLUME
+  AMOUNT
+}
+
+enum InvoiceStatus {
+  DRAFT
+  PENDING_APPROVAL
+  UNPAID
+  PARTIAL
+  PAID
+  OVERDUE
+  CANCELLED
+}
+
+enum PaymentStatus {
+  POSTED
+  VOID
+}
+
+enum ComplaintStatus {
+  NEW
+  VERIFIED
+  IN_PROGRESS
+  WAITING
+  RESOLVED
+  REJECTED
+}
+
+enum WorkOrderStatus {
+  DRAFT
+  ASSIGNED
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum InventoryTxnType {
+  IN
+  OUT
+  ADJUST
+}
+
+enum NotificationType {
+  INVOICE_ISSUED
+  INVOICE_DUE_SOON
+  PAYMENT_RECEIVED
+  CUSTOMER_ARREAR
+  READING_REJECTED
+  COMPLAINT_NEW
+  WORKORDER_ASSIGNED
+  LOW_STOCK
+  SYSTEM
+}
+
+enum WhatsappConnectionStatus {
+  DISCONNECTED
+  CONNECTING
+  QR_READY
+  CONNECTED
+  LOGGED_OUT
+  ERROR
+}
+
+enum WhatsappMessageStatus {
+  QUEUED
+  SENDING
+  SENT
+  DELIVERED
+  READ
+  FAILED
+  UNKNOWN
+}
+
+// ---------------------------------------------------------------------------
+// IDENTITAS & AKSES
+// ---------------------------------------------------------------------------
+
+model User {
+  id           String     @id @default(cuid())
+  email        String     @unique
+  name         String
+  passwordHash String
+  role         Role
+  status       UserStatus @default(ACTIVE)
+  phone        String?
+  avatarUrl    String?
+  lastLoginAt  DateTime?
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+
+  employee Employee?
+  customer Customer?       @relation("CustomerAccount")
+  sessions Session[]
+  resets   PasswordReset[]
+
+  auditLogs         AuditLog[]             @relation("AuditActor")
+  readings          MeterReading[]         @relation("ReadingRecordedBy")
+  verifiedReadings  MeterReading[]         @relation("ReadingVerifiedBy")
+  assignments       ReadingAssignment[]
+  payments          Payment[]              @relation("PaymentReceivedBy")
+  voidedPayments    Payment[]              @relation("PaymentVoidedBy")
+  expenses          Expense[]
+  complaints        Complaint[]            @relation("ComplaintAssignee")
+  workOrders        WorkOrder[]            @relation("WorkOrderAssignee")
+  inventoryTxns     InventoryTransaction[]
+  notifications     Notification[]
+  whatsappMessages  WhatsappMessageLog[]   @relation("WhatsappMessageInitiator")
+  whatsappTemplates WhatsappTemplate[]     @relation("WhatsappTemplateEditor")
+
+  @@index([role, status])
+}
+
+model Session {
+  id         String   @id @default(cuid())
+  userId     String
+  tokenHash  String   @unique
+  ip         String?
+  userAgent  String?
+  createdAt  DateTime @default(now())
+  lastSeenAt DateTime @default(now())
+  expiresAt  DateTime
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model PasswordReset {
+  id        String    @id @default(cuid())
+  userId    String
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+/// Rate limit login yang persisten (dipakai bersama semua instance aplikasi).
+/// scope: "account" (email lowercase) atau "ip" (hanya bila TRUST_PROXY=1).
+/// Tidak punya relasi ke User: email yang tidak terdaftar pun ikut dihitung
+/// supaya pesan login gagal tetap seragam.
+model LoginAttempt {
+  id           String    @id @default(cuid())
+  scope        String
+  identifier   String
+  failures     Int       @default(0)
+  windowStart  DateTime  @default(now()) @map("window_start")
+  blockedUntil DateTime? @map("blocked_until")
+  updatedAt    DateTime  @updatedAt @map("updated_at")
+
+  @@unique([scope, identifier])
+  @@index([updatedAt])
+  @@map("login_attempts")
+}
+
+// ---------------------------------------------------------------------------
+// MASTER: WILAYAH, KATEGORI, PEKERJA, PELANGGAN
+// ---------------------------------------------------------------------------
+
+model ServiceArea {
+  id        String   @id @default(cuid())
+  code      String   @unique
+  name      String
+  address   String?
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  customers   Customer[]
+  assignments EmployeeArea[]
+}
+
+model CustomerCategory {
+  id        String   @id @default(cuid())
+  code      String   @unique
+  name      String
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  customers   Customer[]
+  tariffPlans TariffPlan[]
+}
+
+model Employee {
+  id         String   @id @default(cuid())
+  employeeNo String   @unique
+  userId     String?  @unique
+  name       String
+  phone      String?
+  address    String?
+  position   String
+  joinedAt   DateTime
+  active     Boolean  @default(true)
+  photoUrl   String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  user  User?          @relation(fields: [userId], references: [id], onDelete: SetNull)
+  areas EmployeeArea[]
+}
+
+model EmployeeArea {
+  employeeId String
+  areaId     String
+
+  employee Employee    @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+  area     ServiceArea @relation(fields: [areaId], references: [id], onDelete: Cascade)
+
+  @@id([employeeId, areaId])
+}
+
+model Customer {
+  id           String         @id @default(cuid())
+  customerNo   String         @unique // ANN-000001
+  name         String
+  phone        String?
+  address      String
+  areaId       String?
+  categoryId   String?
+  joinedAt     DateTime       @default(now())
+  status       CustomerStatus @default(ACTIVE)
+  notes        String?
+  photoUrl     String?
+  tariffPlanId String?
+  userId       String?        @unique
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+
+  area       ServiceArea?      @relation(fields: [areaId], references: [id], onDelete: SetNull)
+  category   CustomerCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  tariffPlan TariffPlan?       @relation(fields: [tariffPlanId], references: [id], onDelete: SetNull)
+  user       User?             @relation("CustomerAccount", fields: [userId], references: [id], onDelete: SetNull)
+
+  meters           Meter[]
+  readings         MeterReading[]
+  assignments      ReadingAssignment[]
+  invoices         Invoice[]
+  payments         Payment[]
+  complaints       Complaint[]
+  workOrders       WorkOrder[]
+  notifications    Notification[]
+  whatsappConsent  WhatsappConsent?
+  whatsappMessages WhatsappMessageLog[]
+
+  @@index([status])
+  @@index([areaId])
+  @@index([categoryId])
+  @@index([name])
+}
+
+model Meter {
+  id             String      @id @default(cuid())
+  customerId     String
+  serialNumber   String      @unique
+  size           String? // 1/2 inch, dll
+  brand          String?
+  initialReading Int         @default(0)
+  installedAt    DateTime    @default(now())
+  removedAt      DateTime?
+  status         MeterStatus @default(ACTIVE)
+  createdAt      DateTime    @default(now())
+
+  customer Customer       @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  readings MeterReading[]
+
+  @@index([customerId])
+}
+
+// ---------------------------------------------------------------------------
+// PERIODE, PENCATATAN METER
+// ---------------------------------------------------------------------------
+
+model BillingPeriod {
+  id        String       @id @default(cuid())
+  year      Int
+  month     Int
+  name      String
+  status    PeriodStatus @default(OPEN)
+  createdAt DateTime     @default(now())
+
+  readings    MeterReading[]
+  assignments ReadingAssignment[]
+  invoices    Invoice[]
+
+  @@unique([year, month])
+}
+
+model ReadingAssignment {
+  id         String           @id @default(cuid())
+  periodId   String
+  customerId String
+  officerId  String
+  status     AssignmentStatus @default(ASSIGNED)
+  createdAt  DateTime         @default(now())
+
+  period   BillingPeriod @relation(fields: [periodId], references: [id], onDelete: Cascade)
+  customer Customer      @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  officer  User          @relation(fields: [officerId], references: [id], onDelete: Cascade)
+
+  @@unique([periodId, customerId])
+  @@index([officerId, status])
+}
+
+model MeterReading {
+  id           String        @id @default(cuid())
+  periodId     String
+  customerId   String
+  meterId      String
+  prevReading  Int
+  reading      Int
+  usage        Int
+  photoUrl     String?
+  notes        String?
+  status       ReadingStatus @default(RECORDED)
+  recordedById String
+  recordedAt   DateTime      @default(now())
+  verifiedById String?
+  verifiedAt   DateTime?
+  reviewNote   String?
+  anomalyFlag  String? // HIGH_USAGE | LOW_USAGE | ZERO_USAGE | METER_BROKEN | NO_ACCESS
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  period     BillingPeriod @relation(fields: [periodId], references: [id], onDelete: Restrict)
+  customer   Customer      @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  meter      Meter         @relation(fields: [meterId], references: [id], onDelete: Restrict)
+  recordedBy User          @relation("ReadingRecordedBy", fields: [recordedById], references: [id], onDelete: Restrict)
+  verifiedBy User?         @relation("ReadingVerifiedBy", fields: [verifiedById], references: [id], onDelete: SetNull)
+  invoice    Invoice?
+
+  @@unique([periodId, customerId])
+  @@index([status])
+  @@index([meterId])
+}
+
+// ---------------------------------------------------------------------------
+// TARIF
+// ---------------------------------------------------------------------------
+
+model TariffPlan {
+  id             String        @id @default(cuid())
+  name           String
+  categoryId     String?
+  type           TariffType    @default(FLAT)
+  pricePerM3     Int           @default(0)
+  minimumPolicy  MinimumPolicy @default(NONE)
+  minimumVolume  Int           @default(0)
+  minimumAmount  Int           @default(0)
+  adminFee       Int           @default(0)
+  maintenanceFee Int           @default(0)
+  penaltyEnabled Boolean       @default(false)
+  penaltyPercent Int           @default(0) // persen dari total, 0 = tidak aktif
+  penaltyFlat    Int           @default(0)
+  taxPercent     Int           @default(0)
+  effectiveFrom  DateTime      @default(now())
+  effectiveTo    DateTime?
+  active         Boolean       @default(true)
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+
+  category  CustomerCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  tiers     TariffTier[]
+  customers Customer[]
+  invoices  Invoice[]
+
+  @@index([active, effectiveFrom])
+}
+
+model TariffTier {
+  id         String @id @default(cuid())
+  planId     String
+  fromM3     Int
+  toM3       Int?
+  pricePerM3 Int
+  sortOrder  Int    @default(0)
+
+  plan TariffPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+
+  @@index([planId, sortOrder])
+}
+
+// ---------------------------------------------------------------------------
+// TAGIHAN
+// ---------------------------------------------------------------------------
+
+model Invoice {
+  id             String        @id @default(cuid())
+  invoiceNo      String        @unique
+  customerId     String
+  periodId       String
+  readingId      String        @unique
+  tariffPlanId   String?
+  usage          Int
+  waterCharge    Int
+  adminFee       Int           @default(0)
+  maintenanceFee Int           @default(0)
+  additionalFee  Int           @default(0)
+  penalty        Int           @default(0)
+  tax            Int           @default(0)
+  discount       Int           @default(0)
+  total          Int
+  snapshot       Json // snapshot tarif + rincian perhitungan saat terbit
+  issuedAt       DateTime      @default(now())
+  dueDate        DateTime
+  status         InvoiceStatus @default(UNPAID)
+  approvedById   String?
+  approvedAt     DateTime?
+  cancelReason   String?
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+
+  customer   Customer      @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  period     BillingPeriod @relation(fields: [periodId], references: [id], onDelete: Restrict)
+  reading    MeterReading  @relation(fields: [readingId], references: [id], onDelete: Restrict)
+  tariffPlan TariffPlan?   @relation(fields: [tariffPlanId], references: [id], onDelete: SetNull)
+
+  items       InvoiceItem[]
+  allocations PaymentAllocation[]
+
+  @@index([status, dueDate])
+  @@index([customerId, status])
+  @@index([periodId])
+}
+
+model InvoiceItem {
+  id        String @id @default(cuid())
+  invoiceId String
+  label     String
+  kind      String // WATER | ADMIN | MAINTENANCE | ADDITIONAL | PENALTY | TAX | DISCOUNT
+  amount    Int
+
+  invoice Invoice @relation(fields: [invoiceId], references: [id], onDelete: Cascade)
+
+  @@index([invoiceId])
+}
+
+// ---------------------------------------------------------------------------
+// PEMBAYARAN & KAS
+// ---------------------------------------------------------------------------
+
+model PaymentMethod {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  payments Payment[]
+}
+
+model CashAccount {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  payments Payment[]
+  expenses Expense[]
+}
+
+model Payment {
+  id             String        @id @default(cuid())
+  paymentNo      String        @unique
+  customerId     String
+  amount         Int
+  methodId       String
+  cashAccountId  String?
+  paidAt         DateTime      @default(now())
+  receivedById   String
+  notes          String?
+  status         PaymentStatus @default(POSTED)
+  idempotencyKey String        @unique
+  voidReason     String?
+  voidedById     String?
+  voidedAt       DateTime?
+  createdAt      DateTime      @default(now())
+
+  customer    Customer      @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  method      PaymentMethod @relation(fields: [methodId], references: [id], onDelete: Restrict)
+  cashAccount CashAccount?  @relation(fields: [cashAccountId], references: [id], onDelete: SetNull)
+  receivedBy  User          @relation("PaymentReceivedBy", fields: [receivedById], references: [id], onDelete: Restrict)
+  voidedBy    User?         @relation("PaymentVoidedBy", fields: [voidedById], references: [id], onDelete: SetNull)
+
+  allocations PaymentAllocation[]
+
+  @@index([customerId, status])
+  @@index([paidAt])
+}
+
+model PaymentAllocation {
+  id        String @id @default(cuid())
+  paymentId String
+  invoiceId String
+  amount    Int
+
+  payment Payment @relation(fields: [paymentId], references: [id], onDelete: Cascade)
+  invoice Invoice @relation(fields: [invoiceId], references: [id], onDelete: Restrict)
+
+  @@index([invoiceId])
+  @@index([paymentId])
+}
+
+model ExpenseCategory {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  expenses Expense[]
+}
+
+model Expense {
+  id            String   @id @default(cuid())
+  categoryId    String
+  cashAccountId String?
+  date          DateTime @default(now())
+  amount        Int
+  description   String
+  receiptUrl    String?
+  createdById   String
+  createdAt     DateTime @default(now())
+
+  category    ExpenseCategory @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  cashAccount CashAccount?    @relation(fields: [cashAccountId], references: [id], onDelete: SetNull)
+  createdBy   User            @relation(fields: [createdById], references: [id], onDelete: Restrict)
+
+  @@index([date])
+}
+
+// ---------------------------------------------------------------------------
+// PENGADUAN & PEKERJAAN TEKNIS
+// ---------------------------------------------------------------------------
+
+model Complaint {
+  id          String          @id @default(cuid())
+  ticketNo    String          @unique
+  customerId  String
+  category    String
+  description String
+  photoUrl    String?
+  priority    String          @default("NORMAL")
+  status      ComplaintStatus @default(NEW)
+  assigneeId  String?
+  dueAt       DateTime?
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+
+  customer Customer         @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  assignee User?            @relation("ComplaintAssignee", fields: [assigneeId], references: [id], onDelete: SetNull)
+  events   ComplaintEvent[]
+
+  @@index([status])
+  @@index([customerId])
+}
+
+model ComplaintEvent {
+  id          String          @id @default(cuid())
+  complaintId String
+  status      ComplaintStatus
+  note        String?
+  actorId     String?
+  createdAt   DateTime        @default(now())
+
+  complaint Complaint @relation(fields: [complaintId], references: [id], onDelete: Cascade)
+
+  @@index([complaintId])
+}
+
+model WorkOrder {
+  id             String          @id @default(cuid())
+  workNo         String          @unique
+  customerId     String?
+  location       String?
+  type           String
+  description    String
+  priority       String          @default("NORMAL")
+  assigneeId     String?
+  scheduledAt    DateTime?
+  status         WorkOrderStatus @default(DRAFT)
+  beforePhotoUrl String?
+  afterPhotoUrl  String?
+  cost           Int             @default(0)
+  completionNote String?
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+
+  customer  Customer?              @relation(fields: [customerId], references: [id], onDelete: SetNull)
+  assignee  User?                  @relation("WorkOrderAssignee", fields: [assigneeId], references: [id], onDelete: SetNull)
+  materials WorkOrderMaterial[]
+  invTxns   InventoryTransaction[]
+
+  @@index([status])
+  @@index([assigneeId])
+}
+
+model WorkOrderMaterial {
+  id          String @id @default(cuid())
+  workOrderId String
+  itemId      String
+  quantity    Int
+  unitCost    Int    @default(0)
+
+  workOrder WorkOrder     @relation(fields: [workOrderId], references: [id], onDelete: Cascade)
+  item      InventoryItem @relation(fields: [itemId], references: [id], onDelete: Restrict)
+
+  @@index([workOrderId])
+}
+
+// ---------------------------------------------------------------------------
+// INVENTARIS
+// ---------------------------------------------------------------------------
+
+model InventoryItem {
+  id        String   @id @default(cuid())
+  code      String   @unique
+  name      String
+  category  String
+  unit      String
+  stock     Int      @default(0)
+  minStock  Int      @default(0)
+  location  String?
+  unitCost  Int      @default(0)
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  transactions  InventoryTransaction[]
+  workMaterials WorkOrderMaterial[]
+
+  @@index([category])
+}
+
+model InventoryTransaction {
+  id          String           @id @default(cuid())
+  itemId      String
+  type        InventoryTxnType
+  quantity    Int
+  stockAfter  Int
+  note        String?
+  workOrderId String?
+  createdById String
+  createdAt   DateTime         @default(now())
+
+  item      InventoryItem @relation(fields: [itemId], references: [id], onDelete: Restrict)
+  workOrder WorkOrder?    @relation(fields: [workOrderId], references: [id], onDelete: SetNull)
+  createdBy User          @relation(fields: [createdById], references: [id], onDelete: Restrict)
+
+  @@index([itemId, createdAt])
+}
+
+// ---------------------------------------------------------------------------
+// NOTIFIKASI, AUDIT, PENGATURAN
+// ---------------------------------------------------------------------------
+
+model Notification {
+  id         String           @id @default(cuid())
+  userId     String?
+  customerId String?
+  type       NotificationType @default(SYSTEM)
+  title      String
+  body       String?
+  link       String?
+  readAt     DateTime?
+  createdAt  DateTime         @default(now())
+
+  user     User?     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  customer Customer? @relation(fields: [customerId], references: [id], onDelete: Cascade)
+
+  @@index([userId, readAt])
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  actorId   String?
+  action    String
+  entity    String
+  entityId  String?
+  before    Json?
+  after     Json?
+  reason    String?
+  ip        String?
+  userAgent String?
+  createdAt DateTime @default(now())
+
+  actor User? @relation("AuditActor", fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([entity, entityId])
+  @@index([createdAt])
+  @@index([actorId])
+}
+
+model SystemSetting {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt
+}
+
+model Counter {
+  key   String @id
+  value Int    @default(0)
+}
+
+// ---------------------------------------------------------------------------
+// WHATSAPP AUTO TAGIH
+// ---------------------------------------------------------------------------
+
+/// Satu baris saja (id = "primary"): status koneksi nomor pengirim PAM Annur.
+model WhatsappConnection {
+  id                 String                   @id @default("primary")
+  senderNumber       String?
+  status             WhatsappConnectionStatus @default(DISCONNECTED)
+  lastConnectedAt    DateTime?
+  lastDisconnectedAt DateTime?
+  lastError          String?
+  sessionUpdatedAt   DateTime?
+  updatedAt          DateTime                 @updatedAt
+  createdAt          DateTime                 @default(now())
+}
+
+/// Outbox sekaligus riwayat pengiriman. Worker mengambil baris QUEUED.
+model WhatsappMessageLog {
+  id                String                @id @default(cuid())
+  customerId        String
+  customerName      String
+  recipientPhone    String
+  senderNumber      String?
+  invoiceIds        String[]
+  invoiceNos        String[]
+  totalDue          Int
+  messageSnapshot   String
+  status            WhatsappMessageStatus @default(QUEUED)
+  providerMessageId String?
+  error             String?
+  initiatedById     String?
+  retryOfId         String?
+  idempotencyKey    String                @unique
+  attemptCount      Int                   @default(0)
+  sentAt            DateTime?
+  deliveredAt       DateTime?
+  readAt            DateTime?
+  createdAt         DateTime              @default(now())
+  updatedAt         DateTime              @updatedAt
+
+  customer    Customer             @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  initiatedBy User?                @relation("WhatsappMessageInitiator", fields: [initiatedById], references: [id], onDelete: SetNull)
+  retryOf     WhatsappMessageLog?  @relation("WhatsappRetry", fields: [retryOfId], references: [id], onDelete: SetNull)
+  retries     WhatsappMessageLog[] @relation("WhatsappRetry")
+
+  @@index([customerId, createdAt])
+  @@index([status, createdAt])
+  @@index([providerMessageId])
+}
+
+/// Persetujuan penerima pengingat WhatsApp per pelanggan.
+model WhatsappConsent {
+  id          String    @id @default(cuid())
+  customerId  String    @unique
+  optIn       Boolean   @default(false)
+  source      String?
+  consentedAt DateTime?
+  revokedAt   DateTime?
+  updatedAt   DateTime  @updatedAt
+  createdAt   DateTime  @default(now())
+
+  customer Customer @relation(fields: [customerId], references: [id], onDelete: Cascade)
+}
+
+/// Template pesan tagihan. Placeholder dinamis diisi dari database.
+model WhatsappTemplate {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  content     String
+  active      Boolean  @default(true)
+  updatedById String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  updatedBy User? @relation("WhatsappTemplateEditor", fields: [updatedById], references: [id], onDelete: SetNull)
+}
